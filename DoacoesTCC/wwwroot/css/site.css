@@ -1,0 +1,270 @@
+﻿html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, 'Roboto', sans-serif;
+    color: #2d3748;
+    background-color: #f9fbfd;
+    line-height: 1.6;
+}
+
+/* === Navbar com coração === */
+.navbar {
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    background: linear-gradient(90deg, #1e3c72, #2a5298) !important;
+    padding: 0.75rem 1.25rem;
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+    color: #fff !important;
+    font-weight: 500;
+    margin: 0 0.8rem;
+    position: relative;
+    transition: all 0.25s ease;
+}
+
+    .navbar-nav .nav-link:hover {
+        color: #e0f0ff !important;
+        transform: translateY(-1px);
+    }
+
+    .navbar-nav .nav-link::after {
+        content: '';
+        position: absolute;
+        bottom: 8px;
+        left: 50%;
+        width: 0;
+        height: 2px;
+        background: #a8d0ff;
+        transition: width 0.3s ease, left 0.3s ease;
+        transform: translateX(-50%);
+    }
+
+    .navbar-nav .nav-link:hover::after {
+        width: 60%
+    }
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+/* === Cards === */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s cubic-bezier(0.2, 0, 0.2, 1);
+    margin-bottom: 2rem;
+    overflow: hidden;
+}
+
+
+    .card:hover {
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+        transform: translateY(-4px);
+    }
+
+.card-header {
+    background: #2a5298;
+    color: white;
+    font-weight: 600;
+    padding: 1rem 1.5rem;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.card-body {
+    background: white;
+    padding: 1.75rem;
+}
+
+/* === ✨ BOTÕES — formato moderno, super suave ✨ === */
+.btn {
+    font-weight: 600;
+    border: none;
+    border-radius: 50px; /* 🔑 arredondamento total (pill style) */
+    padding: 0.7rem 1.6rem; /* mais espaçoso */
+    margin: 0.3rem 0.25rem; /* vertical + horizontal */
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.08);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 110px;
+    letter-spacing: 0.3px;
+}
+
+    .btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .btn:active {
+        transform: translateY(0);
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+.btn-primary {
+    background: #2a5298 !important;
+    color: white !important;
+}
+
+    .btn-primary:hover {
+        background: #1e3c72 !important;
+    }
+
+.btn-secondary {
+    background: #6c757d !important;
+    color: white !important;
+}
+
+    .btn-secondary:hover {
+        background: #545b62 !important;
+    }
+
+.btn-outline-primary {
+    border: 2px solid #2a5298 !important;
+    color: #2a5298 !important;
+    background: transparent !important;
+    border-radius: 50px;
+}
+
+    .btn-outline-primary:hover {
+        background: #f0f7ff !important;
+        color: #1e3c72 !important;
+    }
+
+/* === 📝 Formulário de cadastro — formato moderno === */
+.form-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.form-title {
+    text-align: center;
+    color: #1e3c72;
+    margin-bottom: 1.8rem;
+    font-weight: 600;
+}
+
+.form-group {
+    margin-bottom: 1.6rem;
+}
+
+    .form-group label {
+        font-weight: 600;
+        color: #2c3e50;
+        margin-bottom: 0.6rem;
+        display: block;
+    }
+
+.form-control {
+    border-radius: 10px; /* mais suave */
+    border: 1px solid #dbe2e9;
+    padding: 0.85rem 1.1rem;
+    font-size: 1rem;
+    transition: all 0.25s ease;
+    background: #ffffff;
+}
+
+    .form-control:focus {
+        border-color: #3182ce;
+        box-shadow: 0 0 0 3px rgba(42, 82, 152, 0.12), inset 0 1px 3px rgba(0,0,0,0.05);
+        outline: none;
+        background: #fafcff;
+    }
+
+    .form-control::placeholder {
+        color: #a0aec0;
+    }
+
+/* Botões no formulário — centralizados, mais destacados */
+.form-buttons {
+    text-align: center;
+    margin-top: 1.2rem;
+}
+
+    .form-buttons .btn {
+        margin: 0.4rem;
+    }
+/* ✅ Garante que o botão de formulário nunca fique escondido */
+.form-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem; /* espaçamento moderno entre botões */
+    margin-top: 1.5rem;
+    padding-top: 1.2rem;
+    border-top: 1px dashed #edf2f7;
+}
+
+/* Força visibilidade em telas pequenas */
+@media (max-width: 576px) {
+    .form-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+        .form-buttons .btn {
+            margin: 0.3rem 0 !important;
+            padding: 0.75rem;
+            font-size: 1.05rem;
+        }
+}
+
+/* === Tabelas === */
+.table {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    margin-bottom: 2rem;
+}
+
+    .table th {
+        background-color: #2a5298;
+        color: white;
+        font-weight: 600;
+        padding: 1rem 1.25rem;
+    }
+
+    .table td {
+        padding: 1rem 1.25rem;
+        border-color: #edf2f7;
+    }
+
+.table-hover tbody tr:hover {
+    background-color: #f8fbff;
+}
+
+/* === Footer === */
+footer {
+    background: #1e3c72;
+    color: rgba(255, 255, 255, 0.85);
+    padding: 1.25rem 0;
+    margin-top: 3.5rem;
+    font-size: 0.95rem;
+    text-align: center;
+}

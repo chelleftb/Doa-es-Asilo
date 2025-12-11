@@ -1,0 +1,51 @@
+﻿@model DoacoesTCC.Models.Doacao
+
+@{
+    ViewData["Title"] = "Deletar";
+}
+
+<h1 class="form-title text-danger">Confirmar Exclusão</h1>
+
+<div class="row">
+    <div class="col-md-8 offset-md-2">
+        <div class="card">
+            <div class="card-header bg-danger text-white">
+                <i class="fas fa-exclamation-triangle me-2"></i>
+                Tem certeza que deseja excluir esta doação?
+            </div>
+            <div class="card-body">
+                <div class="form-container">
+                    <h5 class="card-title mb-4">Detalhes da Doação</h5>
+
+                    <dl class="row mb-4">
+                        <dt class="col-sm-4 fw-bold text-muted">Produto:</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.Produto)</dd>
+
+                        <dt class="col-sm-4 fw-bold text-muted">Doador:</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.Doador)</dd>
+
+                        <dt class="col-sm-4 fw-bold text-muted">Data:</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.Data)</dd>
+
+                        <dt class="col-sm-4 fw-bold text-muted">Frequência:</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.Frequencia)</dd>
+                    </dl>
+
+                    <form asp-action="Delete" method="post">
+                        <input type="hidden" asp-for="Id" />
+                        <div class="form-buttons">
+                            <input type="submit" value="Excluir" class="btn btn-danger" />
+                            <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-3">
+            <a asp-action="Index" class="btn btn-outline-primary">
+                ← Voltar para a lista
+            </a>
+        </div>
+    </div>
+</div>
